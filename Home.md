@@ -2,4 +2,5 @@
 [http://www.codeskulptor.org/#user41_LyCyQVLfdb_0.py](http://www.codeskulptor.org/#user41_LyCyQVLfdb_0.py)
 
 * Programa que determina si un joven puede beber cerveza
+
 [http://www.codeskulptor.org/#user41_ikATH3uBtt_0.py](http://www.codeskulptor.org/#user41_ikATH3uBtt_0.py)
