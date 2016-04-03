@@ -12,4 +12,4 @@
 [http://www.codeskulptor.org/#user41_89OMKTaOPz_0.py](http://www.codeskulptor.org/#user41_89OMKTaOPz_0.py)
 
 - Programa que determina cual es el mayor de dos numeros enteros
-opcion1: [http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py](http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py)
+[Opcion 1 : http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py](http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py)
