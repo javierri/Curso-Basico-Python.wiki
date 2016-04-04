@@ -17,7 +17,7 @@
 
 ### Estructuras de Repetición
 
-- Mostrar los datos de una lista utilizando la estructura de repetición for-in (cadena de caracteres)
+- Mostrar los datos de una lista utilizando la estructura de repetición for-in (caracteres)
 [http://www.codeskulptor.org/#user41_6HtMA0CB5t_0.py](http://www.codeskulptor.org/#user41_6HtMA0CB5t_0.py)
 
 - Mostrar los datos de una lista utilizando la estructura de repetición for-in (enteros)
