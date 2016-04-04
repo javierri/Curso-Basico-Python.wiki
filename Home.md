@@ -14,3 +14,10 @@
 - Programa que determina cual es el mayor de tres números enteros ...
   * [Opcion 1 : http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py](http://www.codeskulptor.org/#user41_89OMKTaOPz_1.py)
   * [Opcion 2 : http://www.codeskulptor.org/#user41_89OMKTaOPz_2.py](http://www.codeskulptor.org/#user41_89OMKTaOPz_2.py)
+
+Estructuras de Repetición
+
+- Mostrar los datos de una lista utilizando la estructura de repetición for-in
+[http://www.codeskulptor.org/#user41_6HtMA0CB5t_0.py](http://www.codeskulptor.org/#user41_6HtMA0CB5t_0.py)
+
+- 
