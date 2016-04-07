@@ -16,7 +16,7 @@ Hacer los siguientes programas:
 
 **Listas**
 
-# Métodos de las listas
+## Métodos de las listas
 * append()
 * insert(9
 * index()
