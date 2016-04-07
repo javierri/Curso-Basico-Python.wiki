@@ -1,4 +1,4 @@
 
 [Conceptos Básicos](https://github.com/javierri/Curso-Basico-Python/wiki)
 
-[TAREA 1]()
+[TAREA 1](https://github.com/javierri/Curso-Basico-Python/wiki/TAREA-I)
