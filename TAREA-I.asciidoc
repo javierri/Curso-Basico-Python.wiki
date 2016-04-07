@@ -3,8 +3,8 @@
   Si se ingresa por ejemplo 20 y 12, hay 7 enteros entre los valores
   o si se ingresa 7 y 10, hay 2 enteros entre los valores
 
-http://www.codeskulptor.org/#user41_F5xU8qasAE_0.py
-http://www.codeskulptor.org/#user41_F5xU8qasAE_1.py
+- http://www.codeskulptor.org/#user41_F5xU8qasAE_0.py
+- http://www.codeskulptor.org/#user41_F5xU8qasAE_1.py
 
 * Dado la siguiente lista de valores, indicar cuantos valores enteros hay en ella ...
 
@@ -12,10 +12,10 @@ http://www.codeskulptor.org/#user41_F5xU8qasAE_1.py
 
   La respuesta a dar sería 5 valores .. que son el 30, 18, 5, -2, 10
 
-http://www.codeskulptor.org/#user41_S9GonkcNEx_0.py
+- http://www.codeskulptor.org/#user41_S9GonkcNEx_0.py
 
 * Para el primer ejercicio, escribir los valores que hay entre dos numeros ingresados por un usuario
 
   Si se ingresa por ejemplo 8 y 13, escribiria el 9,10,11 y 12
 
-http://www.codeskulptor.org/#user41_uKunN5Zqwq_0.py
+- http://www.codeskulptor.org/#user41_uKunN5Zqwq_0.py
