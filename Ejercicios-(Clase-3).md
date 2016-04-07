@@ -11,3 +11,21 @@ Hacer los siguientes programas:
 * Escribir un programa que muestre los números en las posiciones pares
 
   - [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_0.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_0.py)
+
+***
+
+**Listas**
+
+# Métodos de las listas
+* append()
+* insert(9
+* index()
+* count()
+* remove()
+* sort()
+* reverse()
+
+# Funciones de las listas
+* len()
+* del()
+
