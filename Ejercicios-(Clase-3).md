@@ -15,6 +15,9 @@ Hacer los siguientes programas:
 ***
 
 ## **Listas**
+Métodos y funciones de la listas
+ - [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py)
+
 
 ### Métodos de las listas
 * append()
@@ -29,6 +32,4 @@ Hacer los siguientes programas:
 ### Funciones de las listas
 * len()
 * del()
-
- - [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py)
 
