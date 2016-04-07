@@ -23,4 +23,4 @@
 - Mostrar los datos de una lista utilizando la estructura de repetición for-in (enteros)
 [http://www.codeskulptor.org/#user41_6HtMA0CB5t_1.py](http://www.codeskulptor.org/#user41_6HtMA0CB5t_1.py)
 
-### [Tarea 1](https://github.com/javierri/Curso-Basico-Python/wiki/TAREA-I)
+### [Tarea 1](https://github.com/javierri/Curso-Basico-Python/wiki/Tarea-1)
