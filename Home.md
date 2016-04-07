@@ -3,4 +3,4 @@
 
 - [TAREA 1](https://github.com/javierri/Curso-Basico-Python/wiki/Tarea-1)
 
-* [Ejecicios Clase 3](https://github.com/javierri/Curso-Basico-Python/wiki/EJERCICIO-CLASE-3)
+* [Ejecicios Clase 3](https://github.com/javierri/Curso-Basico-Python/wiki/Ejecicio-(clase-3))
