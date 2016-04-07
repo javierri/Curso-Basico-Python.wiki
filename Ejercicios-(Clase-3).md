@@ -9,3 +9,5 @@ Hacer los siguientes programas:
 - [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ.py)
 
 * Escribir un programa que muestre los números en las posiciones pares
+
+- [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_0.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_0.py)
