@@ -14,18 +14,19 @@ Hacer los siguientes programas:
 
 ***
 
-**Listas**
+## **Listas**
 
-## Métodos de las listas
+### Métodos de las listas
 * append()
-* insert(9
+* insert()
 * index()
 * count()
 * remove()
 * sort()
 * reverse()
+* Extend
 
-# Funciones de las listas
+### Funciones de las listas
 * len()
 * del()
 
