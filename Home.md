@@ -1,6 +1,6 @@
 
-*[Conceptos Básicos (Clase 1 y 2)](https://github.com/javierri/Curso-Basico-Python/wiki)
+* [Conceptos Básicos (Clase 1 y 2)](https://github.com/javierri/Curso-Basico-Python/wiki)
 
--[TAREA 1](https://github.com/javierri/Curso-Basico-Python/wiki/TAREA-I)
+- [TAREA 1](https://github.com/javierri/Curso-Basico-Python/wiki/TAREA-I)
 
-*[Ejecicios Clase 3](https://github.com/javierri/Curso-Basico-Python/wiki/EJERCICIO-CLASE-3)
+* [Ejecicios Clase 3](https://github.com/javierri/Curso-Basico-Python/wiki/EJERCICIO-CLASE-3)
