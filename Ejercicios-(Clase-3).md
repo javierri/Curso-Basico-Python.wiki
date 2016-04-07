@@ -30,3 +30,5 @@ Hacer los siguientes programas:
 * len()
 * del()
 
+ - [http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py](http://www.codeskulptor.org/#user41_Dd1LIrghm4avJwZ_1.py)
+
