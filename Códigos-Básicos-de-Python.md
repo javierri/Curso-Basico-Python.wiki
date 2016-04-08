@@ -3,16 +3,15 @@
 - Programa que determina si un platano es grande (15 cm o más) y es amarillo 
 [http://www.codeskulptor.org/#user41_LyCyQVLfdb_0.py](http://www.codeskulptor.org/#user41_LyCyQVLfdb_0.py)
 
-`
-tam = int( input ("El tama#o del platano") )
-color = input ("Color del platano ")
+`tam = int( input ("El tama#o del platano") )`
+`color = input ("Color del platano ")`
 
-tam_valido = (tam >= 15)
-color_valido = (color == "Amarillo" or color == "amarillo")
+`tam_valido = (tam >= 15)`
+`color_valido = (color == "Amarillo" or color == "amarillo")`
 
-valido = tam_valido and color_valido
-print valido
-`
+`valido = tam_valido and color_valido`
+`print valido`
+
 
 - Programa que determina si un joven puede beber cerveza (edad y acompañante)
 [http://www.codeskulptor.org/#user41_ikATH3uBtt_0.py](http://www.codeskulptor.org/#user41_ikATH3uBtt_0.py)
