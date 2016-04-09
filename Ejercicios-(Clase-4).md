@@ -17,3 +17,5 @@ arreglo con nombre y valores
 
 colores más repetido
 
+numero fuera de la secuencia
+
